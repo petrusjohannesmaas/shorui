@@ -7,5 +7,7 @@ OUT OF SCOPE
 - 23 October 2026 | #7 | A new logo or wordmark. | Needs MADE Outer Sans or design work, its own issue.
 - 23 October 2026 | #7 | Any change to tools/md-encrypted-pdf. | Imported tool with its own history.
 - 23 October 2026 | #7 | A prompt when the window closes with unsaved text. | Belongs to #9.
+- 19 November 2026 | #8 | Rich text or HTML on the clipboard. | Plain text only.
+- 19 November 2026 | #8 | Clipboard history. | Not part of the fix.
 DECISIONS
 NOTES
